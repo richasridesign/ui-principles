@@ -67,7 +67,7 @@ Add it from Customize > Plugins. The skill works in chat; editing Figma files ne
 
 ## Privacy
 
-UI taste is written instructions only. It collects no data and sends nothing anywhere. See [PRIVACY.md](PRIVACY.md).
+UI taste is written instructions only. It collects no data and sends nothing anywhere. See the [privacy policy](https://github.com/richasridesign/ui-taste/blob/main/PRIVACY.md).
 
 ## Feedback
 
