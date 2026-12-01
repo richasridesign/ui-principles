@@ -8,6 +8,9 @@
   },
   "homepage": "https://github.com/richasridesign/ui-taste",
   "repository": "https://github.com/richasridesign/ui-taste",
+  "documentationUrl": "https://github.com/richasridesign/ui-taste#readme",
+  "supportUrl": "https://github.com/richasridesign/ui-taste/issues",
+  "privacyPolicyUrl": "https://github.com/richasridesign/ui-taste/blob/main/PRIVACY.md",
   "license": "MIT",
   "keywords": ["design", "ui", "ux", "design-review", "figma", "accessibility", "typography", "polish"]
 }
