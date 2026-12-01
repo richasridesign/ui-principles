@@ -1,0 +1,13 @@
+{
+  "name": "ui-taste",
+  "displayName": "UI taste",
+  "version": "0.1.0",
+  "description": "Applies 45 classic design principles (Gestalt, hierarchy, typography, colour, usability heuristics, UX laws, Dieter Rams) to your screens and fixes what breaks them, in Figma, Claude Design or code.",
+  "author": {
+    "name": "Richa Srivastava"
+  },
+  "homepage": "https://github.com/richasridesign/ui-taste",
+  "repository": "https://github.com/richasridesign/ui-taste",
+  "license": "MIT",
+  "keywords": ["design", "ui", "ux", "design-review", "figma", "accessibility", "typography", "polish"]
+}

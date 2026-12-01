@@ -1,0 +1,14 @@
+{
+  "name": "ui-taste",
+  "owner": {
+    "name": "Richa Srivastava"
+  },
+  "description": "UI taste: apply 45 classic design principles to your screens.",
+  "plugins": [
+    {
+      "name": "ui-taste",
+      "source": "./",
+      "description": "Applies 45 classic design principles to your screens and fixes what breaks them, in Figma, Claude Design or code."
+    }
+  ]
+}
