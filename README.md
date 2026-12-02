@@ -1,12 +1,12 @@
-# UI taste
+# UI principles
 
 A Claude plugin that checks your screens against 45 classic design principles and fixes what breaks them, right where the design lives: in a Figma file, a Claude Design page, or HTML, CSS and React code.
 
-The principles come from Gestalt psychology, typography, WCAG, Nielsen's usability heuristics, UX laws (Fitts, Hick, Miller, Tesler, Doherty) and Dieter Rams. Each one has a rule, the reason behind it, where it comes from, how to spot the problem on a screen and how to fix it. Read them all in [principles.md](skills/ui-taste/principles.md).
+The principles come from Gestalt psychology, typography, WCAG, Nielsen's usability heuristics, UX laws (Fitts, Hick, Miller, Tesler, Doherty) and Dieter Rams. Each one has a rule, the reason behind it, where it comes from, how to spot the problem on a screen and how to fix it. Read them all in [principles.md](skills/ui-principles/principles.md).
 
 ## What it does
 
-Point it at your screens and say "apply UI taste". It will:
+Point it at your screens and say "apply UI principles". It will:
 
 1. Look at each screen and measure it: spacing, type, colour, contrast, alignment, buttons and copy.
 2. Fix what breaks a principle, with the smallest change that works, using your file's own styles, tokens and components.
@@ -20,7 +20,7 @@ Checkout · Payment
 - 7.1 Buttons say what they do: "OK" → "Pay now"
 ```
 
-Want to look first? Say "check UI taste" and you get the same list without any changes. Screenshots always get a list, since there's nothing to edit.
+Want to look first? Say "check UI principles" and you get the same list without any changes. Screenshots always get a list, since there's nothing to edit.
 
 ## The 45 principles
 
@@ -47,14 +47,14 @@ Want to look first? Say "check UI taste" and you get the same list without any c
 **Claude Code**
 
 ```bash
-claude plugin marketplace add richasridesign/ui-taste
+claude plugin marketplace add richasridesign/ui-principles
 ```
 
 ```bash
-claude plugin install ui-taste@ui-taste
+claude plugin install ui-principles@ui-principles
 ```
 
-Then use `/ui-taste:apply` or `/ui-taste:check`, or just ask Claude to apply UI taste.
+Then use `/ui-principles:apply` or `/ui-principles:check`, or just ask Claude to apply UI principles.
 
 **Claude app (web, desktop, mobile)**
 
@@ -67,11 +67,11 @@ Add it from Customize > Plugins. The skill works in chat; editing Figma files ne
 
 ## Privacy
 
-UI taste is written instructions only. It collects no data and sends nothing anywhere. See the [privacy policy](https://github.com/richasridesign/ui-taste/blob/main/PRIVACY.md).
+UI principles is written instructions only. It collects no data and sends nothing anywhere. See the [privacy policy](https://github.com/richasridesign/ui-principles/blob/main/PRIVACY.md).
 
 ## Feedback
 
-Found a principle applied wrong, or want one added? [Open an issue](https://github.com/richasridesign/ui-taste/issues).
+Found a principle applied wrong, or want one added? [Open an issue](https://github.com/richasridesign/ui-principles/issues).
 
 ## Licence
 

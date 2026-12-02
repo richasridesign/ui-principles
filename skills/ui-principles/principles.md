@@ -1,6 +1,6 @@
-# UI taste · Principles
+# UI principles
 
-The 45 principles UI taste applies to screens: a Figma file, a Claude Design page, HTML or React code, or a screenshot (list only).
+The 45 principles this plugin applies to screens: a Figma file, a Claude Design page, HTML or React code, or a screenshot (list only).
 
 Each principle has a **Rule**, a **Why** and where it comes **From**, plus:
 - **Check:** how to spot it on a screen

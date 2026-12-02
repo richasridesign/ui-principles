@@ -1,11 +1,11 @@
 ---
-name: ui-taste
-description: Apply 45 classic design principles (Gestalt, hierarchy, typography, colour and contrast, Nielsen heuristics, UX laws, UX writing, Dieter Rams) to UI screens and fix what breaks them, in a Figma file, a Claude Design page, HTML, CSS or React code. Use when someone asks to apply UI taste, polish, clean up or fix the design of screens, or to check or review screens against design principles (check mode lists findings without editing). Screenshots and images get a list of fixes only.
+name: ui-principles
+description: Apply 45 classic design principles (Gestalt, hierarchy, typography, colour and contrast, Nielsen heuristics, UX laws, UX writing, Dieter Rams) to UI screens and fix what breaks them, in a Figma file, a Claude Design page, HTML, CSS or React code. Use when someone asks to apply UI principles, polish, clean up or fix the design of screens, or to check or review screens against design principles (check mode lists findings without editing). Screenshots and images get a list of fixes only.
 ---
 
-# UI taste
+# UI principles
 
-UI taste goes through the screens someone points it at, checks them against the 45 principles in [principles.md](principles.md), and fixes what breaks them, right where the design lives.
+UI principles goes through the screens someone points it at, checks them against the 45 principles in [principles.md](principles.md), and fixes what breaks them, right where the design lives.
 
 ## Two modes
 
@@ -30,7 +30,7 @@ Go through all 8 groups in order on every screen. Contrast is a number: compute 
 ### 4. Fix (apply mode only)
 Follow these rules for every fix:
 
-- **Smallest change that works.** Keep the layout structure, brand, content and meaning of the copy. UI taste polishes, it does not redesign.
+- **Smallest change that works.** Keep the layout structure, brand, content and meaning of the copy. It polishes, it does not redesign.
 - **Use what the file already has.** Pick values from the file's own type styles, colour tokens, spacing tokens and components. If no existing value fits, use a value that passes the principle and say so in the report. If the file has no tokens or styles at all, use the same few values everywhere and list them in the report, so the team can turn them into tokens.
 - **Missing variants.** When a fix needs a version of a component the file doesn't have (a secondary or destructive button), add it as a variant of that same local component, keeping the existing one linked so its copies don't break. Never detach copies or draw a one-off.
 - **Don't invent facts in copy.** Labels, button names and error messages are part of the fix (7.1, 7.3, 5.8). But when the real reason or rule isn't known, write clearly marked placeholder copy ("[Say what's wrong and how to fix it]") instead of guessing, and flag it in the report.
