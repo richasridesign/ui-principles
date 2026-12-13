@@ -42,23 +42,9 @@ Want to look first? Say "check UI principles" and you get the same list without 
 - Touch screens you didn't name.
 - Edit components from a shared Figma library. It lists those fixes for the library owner.
 
-## Install
+## Get it
 
-**Claude Code**
-
-```bash
-claude plugin marketplace add richasridesign/ui-principles
-```
-
-```bash
-claude plugin install ui-principles@ui-principles
-```
-
-Then use `/ui-principles:apply` or `/ui-principles:check`, or just ask Claude to apply UI principles.
-
-**Claude app (web, desktop, mobile)**
-
-Add it from Customize > Plugins. The skill works in chat; editing Figma files needs the Figma connector.
+Add UI principles from Customize > Plugins in the Claude app, then say "apply UI principles" or "check UI principles" and name the screens. Editing Figma files needs the Figma connector.
 
 ## Works best with
 
@@ -67,11 +53,11 @@ Add it from Customize > Plugins. The skill works in chat; editing Figma files ne
 
 ## Privacy
 
-UI principles is written instructions only. It collects no data and sends nothing anywhere. See the [privacy policy](https://github.com/richasridesign/ui-principles/blob/main/PRIVACY.md).
+UI principles is written instructions only. It collects no data and sends nothing anywhere. See the [privacy policy](PRIVACY.md).
 
 ## Feedback
 
-Found a principle applied wrong, or want one added? [Open an issue](https://github.com/richasridesign/ui-principles/issues).
+Found a principle applied wrong, or want one added? Open an issue on this plugin's GitHub page.
 
 ## Licence
 
