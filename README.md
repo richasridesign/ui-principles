@@ -42,10 +42,6 @@ Want to look first? Say "check UI principles" and you get the same list without 
 - Touch screens you didn't name.
 - Edit components from a shared Figma library. It lists those fixes for the library owner.
 
-## Get it
-
-Add UI principles from Customize > Plugins in the Claude app, then say "apply UI principles" or "check UI principles" and name the screens. Editing Figma files needs the Figma connector.
-
 ## Works best with
 
 - The Figma connector, to edit Figma files.
