@@ -6,21 +6,14 @@ The principles come from Gestalt psychology, typography, WCAG, Nielsen's usabili
 
 ## What it does
 
-Point it at your screens and say "apply UI principles". It will:
+It works through your screens one by one:
 
 1. Look at each screen and measure it: spacing, type, colour, contrast, alignment, buttons and copy.
-2. Fix what breaks a principle, with the smallest change that works, using your file's own styles, tokens and components.
+2. Fix what breaks a principle, with the smallest change that works, using your file's own styles and components.
 3. Check each screen again after fixing.
 4. Report what changed, screen by screen, with the principle behind each fix.
 
-```
-Checkout · Payment
-- 1.1 Proximity: label gap 16px → 4px above its field
-- 4.1 Contrast: helper text #A0A0A0 (2.6:1) → #6B6B6B (5.3:1)
-- 7.1 Buttons say what they do: "OK" → "Pay now"
-```
-
-Want to look first? Say "check UI principles" and you get the same list without any changes. Screenshots always get a list, since there's nothing to edit.
+It can also only list what it finds, without changing anything. Screenshots always get a list, since there's nothing to edit.
 
 ## The 45 principles
 
@@ -42,18 +35,13 @@ Want to look first? Say "check UI principles" and you get the same list without 
 - Touch screens you didn't name.
 - Edit components from a shared Figma library. It lists those fixes for the library owner.
 
-## Works best with
-
-- The Figma connector, to edit Figma files.
-- A browser or preview, so Claude can see code before and after.
-
 ## Privacy
 
 UI principles is written instructions only. It collects no data and sends nothing anywhere. See the [privacy policy](PRIVACY.md).
 
 ## Feedback
 
-Found a principle applied wrong, or want one added? Open an issue on this plugin's GitHub page.
+Found a principle applied wrong, or want one added? Open an issue in this plugin's repository.
 
 ## Licence
 
